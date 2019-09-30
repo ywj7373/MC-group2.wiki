@@ -1,9 +1,9 @@
 Welcome to the MC-group2 wiki!
 
-2019/09/30 Meeting Summary<br/>
-**discussed detail functions about out app features**<br/>
+2019/09/30 Meeting Summary  
+**Discussed detail functions about out app features**  
 1] usage tracking (+blocking) : tracks usage time of applications.
-manually setting up the time<br/>
+manually setting up the time  
 start time dependent upon ( # of todo list + a + sum of time left until each task + priority(expected time usage)  of each task )
 
 2] gps tracking ( only within SNU campus)<br/>
