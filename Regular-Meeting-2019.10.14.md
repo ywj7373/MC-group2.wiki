@@ -14,6 +14,15 @@ Design Review : https://www.figma.com/file/gZK9ujZWFSWpBMqSSd6qQa/Mobile-computi
 - We need to decide project manager for each iterations 
 - Minimum API level -> 6.0 (android marshmallow)
 - set the name -> blueElephant X, redElephant O -> BlueCat
+
+**3] Iterations
+Iteration	Duration	Main goal	Leader
+1	7th Oct - 13th Oct	Initial planning, scheduling, mockups	Marita
+2	14th Oct - 21st Oct	learn functionality, implement basic funtionality	jinyeong kim
+3	22th Oct - 4th Nov	develop basic form into MVP	Seungwoo Jo
+4	5th Nov - 18th Nov	implement features left	Rachel Gan
+5	19th Nov - 2nd Dec	testing	YoungWoong Jun
+6	3rd Dec - 9th Dec	finalize, buffer, presentation	Marita
 - Project Manager -> 5th Jeon, 4th Gan, 2nd Kim, 3rd Jo, 6th Marita
 - Leader’s role -> nagging, check everything on schedule, documenting ( regular meeting, git wiki ) ,briefing ( how the iteration went. )
 - Suggestion -> git convention (https://docs.google.com/document/d/1kgk5CfUtX9MJvyKcPmUy0TV5HgZJXwN6J8ubx_iXVzo/edit)
