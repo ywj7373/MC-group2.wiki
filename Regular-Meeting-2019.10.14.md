@@ -1,6 +1,6 @@
 Design Review : https://www.figma.com/file/gZK9ujZWFSWpBMqSSd6qQa/Mobile-computing-Fall19---Anti-procrastination-manager?node-id=0%3A1
 
-1] Suggestions on the Design
+**1] Suggestions on the Design**
 - Location Alarm -> I don’t want alarm to go off on holiday -> so, how about an option to select day of week??
 - To do list ( to-do list includes homework mode )
 - '*' button -> + button? deletion by swiping adding by clicking button
@@ -9,7 +9,7 @@ Design Review : https://www.figma.com/file/gZK9ujZWFSWpBMqSSd6qQa/Mobile-computi
 - UI for app blocking would have multiple icons if it is blocking multiple apps.
 - HW mode page -> HW mode enabled -> no separate page for HW mode, integrated with todo list page
 
-2] Some Decisions and Suggestions
+**2] Some Decisions and Suggestions**
 
 - We need to decide project manager for each iterations 
 - Minimum API level -> 6.0 (android marshmallow)
