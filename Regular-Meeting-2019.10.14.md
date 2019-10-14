@@ -14,6 +14,10 @@ Design Review : https://www.figma.com/file/gZK9ujZWFSWpBMqSSd6qQa/Mobile-computi
 - We need to decide project manager for each iterations 
 - Minimum API level -> 6.0 (android marshmallow)
 - set the name -> blueElephant X, redElephant O -> BlueCat
+- Leader’s role -> nagging, check everything on schedule, documenting ( regular meeting, git wiki ) ,briefing ( how the iteration went. )
+- Suggestion -> git convention (https://docs.google.com/document/d/1kgk5CfUtX9MJvyKcPmUy0TV5HgZJXwN6J8ubx_iXVzo/edit)
+- Please ‘pull’ before start working on the project.
+- Kotlin vs Java ? -> Personal choice but try to keep on with Kotlin
 
 **3] Iterations
 Iteration	Duration	Main goal	Leader
@@ -24,10 +28,6 @@ Iteration	Duration	Main goal	Leader
 5	19th Nov - 2nd Dec	testing	YoungWoong Jun
 6	3rd Dec - 9th Dec	finalize, buffer, presentation	Marita
 - Project Manager -> 5th Jeon, 4th Gan, 2nd Kim, 3rd Jo, 6th Marita
-- Leader’s role -> nagging, check everything on schedule, documenting ( regular meeting, git wiki ) ,briefing ( how the iteration went. )
-- Suggestion -> git convention (https://docs.google.com/document/d/1kgk5CfUtX9MJvyKcPmUy0TV5HgZJXwN6J8ubx_iXVzo/edit)
-- Please ‘pull’ before start working on the project.
-- Kotlin vs Java ? -> Personal choice but try to keep on with Kotlin
 
 
 
