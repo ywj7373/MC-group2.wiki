@@ -8,12 +8,12 @@
 * Location-Reminder
  1. using ODSayAPI : calculate estimated travel time
  2. GPS : get current location
-  - every 5 seconds => settings based _ can be changed as we move on
+ 3. every 5 seconds => settings based _ can be changed as we move on
 
 * App-Blocking
  1. read usage data
  2. MVP
-  - services related with app-blocking
+  $ services related with app-blocking
 
 * etc
  1. Notification example code
