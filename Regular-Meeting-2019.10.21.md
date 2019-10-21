@@ -1,5 +1,5 @@
 # Agenda
-****1. How it went during the iteration 2
+**** 1. How it went during the iteration 2
 
 * Homework mode & To-do list
  - To-do list UI
@@ -20,7 +20,7 @@
  - Settings page
  - Getting to know what we're doing
 
-****2. goals for next iteration
+**** 2. goals for next iteration
 
 * Homework mode & To-do list
  - To-do list _ MVVM, Room
@@ -34,7 +34,7 @@
  - configure the actual settings and make them properly work.
  - list the apps for blocking
 
-****3. Other suggestions & ideas
+**** 3. Other suggestions & ideas
  - put all services under 'service directory' (ex. notification ~~)
  - each group add their own settings under settings page
  - please add separate issues ( location-reminder )
