@@ -23,6 +23,9 @@
 **TODO this week**
 - alarm feature (5 mins before timeout) - vibration to make sure if user is awake
 
-
+## Paper Presentation (Automatic and Scalable Fault Detection in Mobile Applications) - 25 mins
+- Meeting at Nov 12, 7pm - 9pm
+- Read paper by Nov 12
+- Prepare common slides 
 
 
