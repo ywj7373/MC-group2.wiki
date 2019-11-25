@@ -29,5 +29,6 @@
 
 ### Additional TODOs
 - remove crashing errors
+- merge foreground services
 
 
