@@ -10,6 +10,7 @@
 **Last week**  
  - block all restricted app while in hw mode  
  - improved UI  
+ - implement smart(er) blocking
 
 **TODO this week** 
  - debugging  
